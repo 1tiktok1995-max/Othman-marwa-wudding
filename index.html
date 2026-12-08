@@ -9,7 +9,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-
 *{
 margin:0;
 padding:0;
@@ -21,37 +20,45 @@ body {
   background-image: url('IMG_٢٠٢٦١٢٠٨_٠٤٥٩١٩.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed; 
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #5b4636;
 }
 
-
 .card{
-max-width:900px;
-width:100%;
-background:rgba(255,255,255,.92);
-backdrop-filter:blur(12px);
-border-radius:30px;
-padding:40px 25px;
-box-shadow:0 15px 40px rgba(0,0,0,.15);
-text-align:center;
+max-width: 750px;
+width: 100%;
+background: rgba(255, 255, 255, 0.55); /* شفافية تسمح بظهور الخلفية بوضوح */
+backdrop-filter: blur(4px);
+border-radius: 30px;
+padding: 40px 25px;
+box-shadow: 0 15px 40px rgba(0,0,0,.1);
+text-align: center;
+border: 1px solid rgba(255,255,255,0.6);
 }
 
 .small-title{
 font-size:22px;
-color:#9b7b58;
+color:#8a6a4b;
 margin-bottom:10px;
+font-weight: 600;
 }
 
 .main-title{
 font-size:55px;
 font-weight:700;
 margin-bottom:10px;
-color:#7b5d43;
+color:#6e5036;
 }
 
 .subtitle{
 font-size:22px;
 margin-bottom:30px;
+font-weight: 600;
 }
 
 .inviter{
@@ -59,54 +66,46 @@ font-size:20px;
 margin-bottom:20px;
 }
 
-.names{
-font-size:52px;
-font-weight:bold;
-color:#8a6a4b;
-margin:25px 0;
-}
-
-.names span{
-color:#c7a36d;
-}
-
 .countdown-title{
-font-size:25px;
+font-size:24px;
 margin-top:30px;
 margin-bottom:20px;
+font-weight: 700;
 }
 
 .countdown{
 display:flex;
 justify-content:center;
-gap:15px;
+gap:12px;
 flex-wrap:wrap;
 margin-bottom:30px;
 }
 
 .box{
-background:white;
-width:120px;
-padding:20px 10px;
+background: rgba(255, 255, 255, 0.85);
+width:110px;
+padding:18px 10px;
 border-radius:20px;
 box-shadow:0 5px 15px rgba(0,0,0,.08);
 }
 
 .number{
-font-size:38px;
+font-size:36px;
 font-weight:bold;
 color:#7b5d43;
 }
 
 .label{
-font-size:18px;
+font-size:17px;
 margin-top:5px;
+font-weight: 600;
 }
 
 .info{
-font-size:22px;
+font-size:21px;
 line-height:2;
 margin-top:15px;
+font-weight: 600;
 }
 
 .btn{
@@ -118,6 +117,7 @@ color:white;
 text-decoration:none;
 border-radius:14px;
 font-size:18px;
+font-weight: 600;
 transition:.3s;
 }
 
@@ -127,8 +127,9 @@ background:#947044;
 
 .footer{
 margin-top:35px;
-font-size:20px;
+font-size:19px;
 line-height:2;
+font-weight: 600;
 }
 
 .golden{
@@ -137,29 +138,23 @@ font-weight:bold;
 }
 
 @media(max-width:768px){
-
 .main-title{
 font-size:38px;
 }
-
-.names{
-font-size:36px;
-}
-
 .box{
-width:90px;
+width:72px;
+padding: 12px 5px;
 }
-
 .number{
-font-size:28px;
+font-size:26px;
 }
-
+.label{
+font-size:14px;
+}
 .info{
 font-size:18px;
 }
-
 }
-
 </style>
 </head>
 <body>
@@ -176,7 +171,7 @@ font-size:18px;
 
 <p class="inviter">
 يتشرف
-<br><br>
+<br>
 <strong>محمد الطواهيه (أبو عثمان)</strong>
 <br>
 بدعوتكم الكريمة لحضور حفل زفاف ابنه
@@ -211,55 +206,41 @@ font-size:18px;
 </div>
 
 <div class="info">
-
 📅 الأربعاء 31 / 12 / 2026
-
 <br>
-
 🕕 من الساعة 6:00 مساءً حتى الساعة 8:00 مساءً
-
 <br>
-
 📍 ديوان عشيرة الطواهيه - عيرا
-
 </div>
 
 <a class="btn"
-href="https://maps.app.goo.gl/7AuQGWBzpRn666BJ8 "
+href="https://maps.app.goo.gl/7AuQGWBzpRn666BJ8"
 target="_blank">
 📍 عرض موقع الحفل
 </a>
 
 <div class="footer">
-
 وجودكم بيننا يزيد فرحتنا اكتمالًا،
 وحضوركم هو أجمل هدية نعتز بها.
-
 <br><br>
-
 🤍 ننتظركم بكل محبة وسرور 🤍
-
 </div>
 
 </div>
 
 <script>
-
-const weddingDate = new Date("2036-12-31T18:00:00");
+const weddingDate = new Date("2026-12-31T18:00:00");
 
 function updateCountdown(){
-
 const now = new Date();
 const diff = weddingDate - now;
 
 if(diff <= 0){
-
 document.querySelector(".countdown").innerHTML = `
 <h2 style="color:#b8925f">
 🎉 أهلاً وسهلاً بكم في حفل زفاف عثمان ومروة 🎉
 </h2>
 `;
-
 return;
 }
 
@@ -272,12 +253,10 @@ document.getElementById('days').innerText = days;
 document.getElementById('hours').innerText = hours;
 document.getElementById('minutes').innerText = minutes;
 document.getElementById('seconds').innerText = seconds;
-
 }
 
 updateCountdown();
 setInterval(updateCountdown,1000);
-
 </script>
 
 </body>
